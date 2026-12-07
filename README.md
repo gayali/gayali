@@ -1,28 +1,69 @@
-## Hi, I'm Gaurav
+<div align="center">
 
-Senior Backend & AI Engineer with 8+ years of experience building web products with Laravel, Symfony, Vue.js and AWS. Lately I focus on AI features in production: LLM pipelines, AI agents and MCP.
+<a href="https://gauravgayali.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Gaurav+%F0%9F%91%8B;Senior+Backend+%26+AI+Engineer;Laravel+%C2%B7+Symfony+%C2%B7+Vue+%C2%B7+AWS;Shipping+LLM+features+to+production;Open+to+new+opportunities" alt="Hi, I'm Gaurav. Senior Backend & AI Engineer." />
+</a>
 
-Currently **open to Senior Backend or AI Engineer roles** (Bangalore or remote).
+<a href="https://gauravgayali.com"><img src="https://img.shields.io/badge/Portfolio-gauravgayali.com-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a> <a href="https://gauravgayali.com/blogs"><img src="https://img.shields.io/badge/Blog-Read-a78bfa?style=for-the-badge&logo=rss&logoColor=white" alt="Blog" /></a> <a href="https://www.linkedin.com/in/gaurav-gayali"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge" alt="LinkedIn" /></a> <a href="https://x.com/gaurav_gayali"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 
-[Portfolio](https://gauravgayali.com) · [Blog](https://gauravgayali.com/blogs) · [LinkedIn](https://www.linkedin.com/in/gaurav-gayali) · [X](https://x.com/gaurav_gayali)
+</div>
 
-### Tech I work with
+---
 
-[![Tech stack](https://skillicons.dev/icons?i=php,laravel,symfony,vue,ts,nodejs,tailwind,mysql,redis,aws,docker,githubactions&perline=12)](https://gauravgayali.com/#skills)
+```php
+<?php
 
-**AI:** Claude, OpenAI and Gemini APIs · structured output · async LLM pipelines · AI agents · MCP · Claude Code
+namespace Bangalore\India;
 
-### Projects
+final class GauravGayali extends Engineer implements BuildsProducts, ShipsAI
+{
+    public string $role       = 'Senior Backend & AI Engineer';
+    public int    $experience = 8; // years, and counting
 
-- **[Aerionis Pharmate](https://pharmate.aerionisglobal.com)**: a live pharmacy management system with POS billing, GST invoices, and batch and expiry tracking. Laravel, Vue, MySQL. Co-founder and sole developer.
-- **[Project management system](https://github.com/gayali/project-backend)**: Agile and Kanban boards with role-based access and Slack integration. Laravel API with a [Vue frontend](https://github.com/gayali/project-frontend).
-- **Book catalogue** in [Laravel](https://github.com/gayali/laravel-book-catalogue) and [Vue](https://github.com/gayali/vue-book-catalogue): search, language filters, sorting and pagination over the Gutendex API.
+    public array $backend  = ['Laravel', 'Symfony', 'PHP', 'Node.js'];
+    public array $frontend = ['Vue.js', 'Inertia', 'TypeScript', 'Tailwind'];
+    public array $cloud    = ['AWS', 'Docker', 'MySQL', 'Redis', 'Elasticsearch'];
+    public array $ai       = ['LLM pipelines', 'AI agents', 'MCP', 'Claude Code'];
 
-### Latest writing
+    public bool $openToWork = true; // Senior Backend / AI Engineer · Bangalore or remote
+
+    public function motto(): string
+    {
+        return 'Clean systems, measurable impact.';
+    }
+}
+```
+
+### 🧰 Toolbox
+
+<a href="https://gauravgayali.com/#skills">
+  <img src="https://skillicons.dev/icons?i=php,laravel,symfony,vue,ts,nodejs,tailwind,mysql,redis,aws,docker,githubactions&perline=12" alt="PHP, Laravel, Symfony, Vue, TypeScript, Node.js, Tailwind, MySQL, Redis, AWS, Docker, GitHub Actions" />
+</a>
+
+### 🚀 Things I've built
+
+| | Project | What it is |
+|---|---|---|
+| 💊 | **[Aerionis Pharmate](https://pharmate.aerionisglobal.com)** | Live pharmacy management system: POS billing, GST invoices, batch and expiry tracking. Co-founder and sole developer. |
+| 📋 | **[Project management system](https://github.com/gayali/project-backend)** | Agile and Kanban boards with role-based access and Slack integration. Laravel API + [Vue frontend](https://github.com/gayali/project-frontend). |
+| 📚 | **Book catalogue** ([Laravel](https://github.com/gayali/laravel-book-catalogue) · [Vue](https://github.com/gayali/vue-book-catalogue)) | Search, language filters, sorting and pagination over the Gutendex API. |
+
+### ✍️ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
 - [Laravel + Inertia + Vue to iOS & Android with Capacitor](https://gauravgayali.com/blogs/one-codebase-three-platforms-build-a-web-app-and-a-store-ready-mobile-app-with-laravel-inertia-vue-and-capacitor)
 - [Laravel with Inertia and Vue: a 2026 guide](https://gauravgayali.com/blogs/laravel-with-inertia-vue-2026-guide)
 <!-- BLOG-POST-LIST:END -->
 
-[All posts →](https://gauravgayali.com/blogs)
+➡️ [All posts](https://gauravgayali.com/blogs)
+
+### 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gayali/gayali/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/gayali/gayali/output/github-snake.svg" alt="A snake eating my GitHub contribution graph" />
+</picture>
+
+<div align="center">
+  <sub>Hiring for a senior backend or AI role? Let's talk: <a href="https://gauravgayali.com">gauravgayali.com</a></sub>
+</div>
