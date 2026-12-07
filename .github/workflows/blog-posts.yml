@@ -1,0 +1,21 @@
+# Refreshes the "Latest writing" list in README.md from the blog's RSS feed once a day.
+name: Latest blog posts
+
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: 'https://gauravgayali.com/feed.xml'
+          max_post_count: 5
+          commit_message: 'Update latest blog posts'
