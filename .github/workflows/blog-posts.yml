@@ -14,8 +14,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      # Shows in the log whether the runner can reach the feed, and how fast, if the next step fails.
+      - name: Check the feed is reachable
+        continue-on-error: true
+        run: |
+          curl -sS -4 -o /dev/null --retry 3 --max-time 30 \
+            -w 'IPv4: HTTP %{http_code}, connect %{time_connect}s, total %{time_total}s\n' \
+            https://gauravgayali.com/feed.xml
+
       - uses: gautamkrishnar/blog-post-workflow@v1
+        env:
+          # The site is hosted in India. From a GitHub runner each connection takes longer than
+          # Node's 250 ms per-address limit ("happy eyeballs"), so every address is abandoned and
+          # the fetch fails with "AggregateError". Connect normally instead, IPv4 first (runners
+          # have no IPv6).
+          NODE_OPTIONS: --no-network-family-autoselection --dns-result-order=ipv4first
         with:
           feed_list: 'https://gauravgayali.com/feed.xml'
           max_post_count: 5
           commit_message: 'Update latest blog posts'
+          retry_count: 3
+          retry_wait_time: 10
