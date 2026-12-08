@@ -51,8 +51,11 @@ final class GauravGayali extends Engineer implements BuildsProducts, ShipsAI
 ### ✍️ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
-- [Laravel + Inertia + Vue to iOS & Android with Capacitor](https://gauravgayali.com/blogs/one-codebase-three-platforms-build-a-web-app-and-a-store-ready-mobile-app-with-laravel-inertia-vue-and-capacitor)
-- [Laravel with Inertia and Vue: a 2026 guide](https://gauravgayali.com/blogs/laravel-with-inertia-vue-2026-guide)
+- [Multi-Model AI in Production: GPT, Claude, Gemini or Mistral?](https://gauravgayali.com/blogs/multi-model-ai-in-production)
+- [Async LLM Pipelines in Laravel: Queues, Retries and Structured Output](https://gauravgayali.com/blogs/laravel-async-llm-pipeline)
+- [Build an MCP Server in Laravel So AI Agents Can Use Your App](https://gauravgayali.com/blogs/laravel-mcp-server)
+- [Laravel + Inertia + Vue to iOS &amp; Android with Capacitor](https://gauravgayali.com/blogs/laravel-inertia-vue-ios-android-capacitor)
+- [Laravel with Inertia Vue 2026 Guide](https://gauravgayali.com/blogs/laravel-with-inertia-vue-2026-guide)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All posts](https://gauravgayali.com/blogs)
