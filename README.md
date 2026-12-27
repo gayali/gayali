@@ -1,8 +1,6 @@
 <div align="center">
 
-<a href="https://gauravgayali.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Gaurav+%F0%9F%91%8B;Senior+Backend+%26+AI+Engineer;Laravel+%C2%B7+Symfony+%C2%B7+Vue+%C2%B7+AWS;Shipping+LLM+features+to+production;Open+to+new+opportunities" alt="Hi, I'm Gaurav. Senior Backend & AI Engineer." />
-</a>
+
 
 <a href="https://gauravgayali.com"><img src="https://img.shields.io/badge/Portfolio-gauravgayali.com-7c3aed?style=for-the-badge" alt="Portfolio" /></a> <a href="https://gauravgayali.com/blogs"><img src="https://img.shields.io/badge/Blog-Read-a78bfa?style=for-the-badge" alt="Blog" /></a> <a href="https://www.linkedin.com/in/gaurav-gayali"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge" alt="LinkedIn" /></a> <a href="https://x.com/gaurav_gayali"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 
